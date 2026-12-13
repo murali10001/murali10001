@@ -1,16 +1,36 @@
-## Hi there 👋
+# Murali Dharan M
 
-<!--
-**murali10001/murali10001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend Developer | Java | Spring Boot
 
-Here are some ideas to get you started:
+Computer Science student focused on backend engineering, REST API development, and building reliable software applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### TECH STACK
+
+**Languages:** Java · JavaScript · C · SQL
+
+**Backend:** Spring Boot · Spring Security · Spring Data JPA · Hibernate · JDBC
+
+**Frontend:** React.js · Redux Toolkit · Tailwind CSS
+
+**Database:** PostgreSQL · MongoDB · MySQL
+
+**Tools:** Git · GitHub · Docker · Jenkins · Maven · Postman
+
+### CURRENT FOCUS
+
+- Backend Engineering
+- System Design
+- DevOps & CI/CD
+
+### EDUCATION
+
+B.E. Computer Science and Engineering  
+SRM TRP Engineering College
+
+### ACHIEVEMENTS
+
+🏅 NPTEL Programming in Java — Elite + Gold (94%)
+
+### CONNECT
+
+[LinkedIn](https://linkedin.com/in/murali10001) · [Email](mailto:mmdharan2006@gmail.com)
